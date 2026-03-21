@@ -20,7 +20,7 @@ context.hrlr_roll_value -- the current value of the roll, before this calculatin
 #### context.hrlr_modify_bounds
 This context is used to modify the minimum and maximum value of a Die's roll (only once for the whole rolling process). Return `hrlr_min_mod = x` and/or `hrlr_max_mod = y` in a calculate function's return table to **add** (not set) x and y to the lower and upper bounds respectively.
 ```lua
-if context.hrlr_dice_mod then
+if context.hrlr_modify_bounds then
 ```
 ```lua
 context.hrlr_die
